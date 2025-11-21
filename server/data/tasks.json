@@ -1,0 +1,20 @@
+[
+  {
+    "id": "031c0fb1-265f-4e4a-8d82-09d65184e657",
+    "title": "Test Task",
+    "description": "This is a test task for MongoDB",
+    "createdAt": "2025-09-19T16:05:16.508Z"
+  },
+  {
+    "id": "fac4970e-3cf8-45e6-9d6e-0355de380208",
+    "title": "MongoDB Task",
+    "description": "Testing MongoDB integration",
+    "createdAt": "2025-09-19T16:07:02.405Z"
+  },
+  {
+    "id": "87ec5eed-8664-4f46-8c4a-4f7cc687d6eb",
+    "title": "MongoDB Integration Test",
+    "description": "Testing the full MongoDB integration with React frontend",
+    "createdAt": "2025-09-19T16:28:08.444Z"
+  }
+]
